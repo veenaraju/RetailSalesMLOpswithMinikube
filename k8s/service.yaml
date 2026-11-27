@@ -1,16 +1,17 @@
+
 apiVersion: v1
 kind: Service
 
 metadata:
-  name: retail-sales-service
+  name: retailsales-service
 
 spec:
-  type: NodePort
+  type: ClusterIP
 
   selector:
-    app: retail-sales-api
+    app: retailsales-api
 
   ports:
-    - port: 8000
+    - protocol: TCP
+      port: 8000
       targetPort: 8000
-      nodePort: 30080
