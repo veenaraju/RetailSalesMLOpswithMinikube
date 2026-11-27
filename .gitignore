@@ -1,0 +1,21 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Model files
+models/*.pkl
+
+# Processed data
+data/processed/
+
+# IDE
+.vscode/
+
+# Operating System
+.DS_Store
+Thumbs.db
