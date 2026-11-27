@@ -1,0 +1,32 @@
+artifact_path: file:///C:/Users/veens/Python_Projects/RetailSalesMLOpswithMinikube/mlruns/1/models/m-dbf4f4ed3f854830a45adfd5219719da/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.9
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-dbf4f4ed3f854830a45adfd5219719da
+model_size_bytes: 2568
+model_uuid: m-dbf4f4ed3f854830a45adfd5219719da
+prompts: null
+run_id: 21d5626afc114cc7a234fb5de686f6f9
+signature:
+  inputs: '[{"type": "string", "name": "Product", "required": true}, {"type": "long",
+    "name": "Quantity", "required": true}, {"type": "long", "name": "UnitPrice", "required":
+    true}, {"type": "long", "name": "Discount", "required": true}, {"type": "long",
+    "name": "AdvertisingSpend", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-27 09:53:19.753862'

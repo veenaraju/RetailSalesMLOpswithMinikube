@@ -11,7 +11,14 @@ from sklearn.linear_model import LinearRegression
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 from src.preprocessing import load_data, preprocess_data
+import mlflow
+import mlflow.sklearn
 
+mlflow.set_tracking_uri("sqlite:///mlflow.db")
+
+mlflow.set_experiment("RetailSales_Experiment")
+
+mlflow.sklearn.autolog()
 # --------------------------------------------------
 # 1. Load configuration
 # --------------------------------------------------
